@@ -8,7 +8,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-06 | Sun | Offline AI assistant checklist (`posts/2026-12-06-offline-ai-assistant`) | scheduled 10:00 | 7558778690041301345 | |
 | 2026-12-08 | Tue | Microsoft Foundry (formerly Azure AI Foundry) for developers & AI engineers (`posts/2026-12-08-microsoft-foundry`, riso theme) | scheduled 10:00 | -7111287230282053713 | |
 | 2026-12-10 | Thu | Chat assistant UI/UX checklist (`posts/2026-12-10-chat-assistant-ui-ux`, Canva) | scheduled 10:00 | -205596199671280383 | |
-| 2026-12-12 | Sat | Guardrails checklist for agentic AI assistants (requested by pratheksha) | idea | | |
+| 2026-12-12 | Sat | Guardrails checklist for agentic AI assistants (`posts/2026-12-12-agentic-ai-guardrails`, minimal, Figma) | drafted, awaiting approval (10:00) | | |
 
 ## Backlog
 Add ideas here: topics pratheksha sends, questions from comments, and things that worked well before.

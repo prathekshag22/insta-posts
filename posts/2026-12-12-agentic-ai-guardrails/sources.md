@@ -1,0 +1,9 @@
+# Sources (checked 2026-12-05)
+
+- OWASP GenAI Security Project, Top 10 for Agentic Applications (released 2025-12-09), exact ASI01-ASI10 names: https://genai.owasp.org/2025/12/09/owasp-top-10-for-agentic-applications-the-benchmark-for-agentic-security-in-the-age-of-autonomous-ai/
+- Resource page: https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/
+- TechRepublic: "input by over 100 security researchers"; Least Agency = "only granting agents the minimum autonomy required to perform safe, bounded tasks": https://www.techrepublic.com/article/news-owasp-ai-agent-risk-list/
+- Auth0, lessons from the OWASP agentic Top 10 (Least Agency, "autonomy is a feature that should be earned"; own agent identity; short-lived task-scoped tokens; human approval for irreversible actions; step-up auth; segment/authorize memory; mTLS/signed agent-to-agent; egress allowlists; central credential revocation): https://auth0.com/blog/owasp-top-10-agentic-applications-lessons/
+- Palo Alto Networks on the OWASP agentic Top 10 (validate data before it enters memory; traceability for every action; audit tool invocation chains; monitor abnormal tool usage): https://paloaltonetworks.com/blog/cloud-security/owasp-agentic-ai-security/
+- MCP specification 2026-07-28, Security Best Practices (show exact command and require explicit approval; sandbox with minimal default privileges; block private IP ranges and 169.254.169.254; no token passthrough; progressive least-privilege scopes): https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices
+- OpenAI Agents SDK, Guardrails and human review (input, output and tool guardrails; tripwires; needs_approval; pause with interruptions and resume from state): https://developers.openai.com/api/docs/guides/agents/guardrails-approvals
