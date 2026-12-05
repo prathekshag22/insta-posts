@@ -19,7 +19,7 @@ Developers, AI engineers and tech-curious builders. Tone: a senior engineer expl
 Use **interaction cues**: small handwritten notes ("start here", "the one people skip", "non-negotiable"), swipe arrows, a question in the caption, and a recap made for screenshots.
 
 ## Design source
-The default is **Canva, using top-rated designs that fit the use case** (pratheksha's rule, Dec 2026). For each post, pick the strongest carousel style for that content type, such as a checklist, explainer, tool tour or comparison. Keep it subtle, artistic and human-made looking. Vary styles between posts so the feed doesn't get repetitive. The systems below are the in-repo fallback templates.
+The default is **Figma, in the minimal style** (pratheksha, Dec 2026, after finding the riso and Canva looks "too much design"). Minimal style: background `#F7F5F0`, ink `#1E1E1C`, muted text `#66655F`, one accent `#3F5E55`, Instrument Sans, small uppercase section label + `NN/10` page number, thin rules between items, handle bottom-left, "Swipe →" bottom-right, no illustrations or icons. Reference file: Figma `hBlcgMxp1cY3KyeEURLePP` (post 5). Canva is the second choice. The systems below are the in-repo fallback templates.
 
 ## Fallback design system: editorial (`render_html.py`)
 - **Background:** warm paper `#F3EDE3` with light grain. Ink `#2A2825`, muted text `#5E584F`.

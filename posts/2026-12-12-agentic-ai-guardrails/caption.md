@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Sat 2026-12-12 10:00 IST (Metricool best hour for Saturday)
+Status: SCHEDULED Sat 2026-12-12 10:00 IST (Metricool uuid -6918291295617726657)
 Design: Figma file hBlcgMxp1cY3KyeEURLePP (https://www.figma.com/design/hBlcgMxp1cY3KyeEURLePP), minimal style, native 1080x1350. Canva draft DAHc2MaMV6o kept as backup.
 
 Chatbots answer. Agents act. That's why they need guardrails. 🛡️
