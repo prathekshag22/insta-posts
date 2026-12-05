@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Mon 2026-12-07 18:00 IST.
+Status: SCHEDULED Mon 2026-12-07 18:00 IST (Metricool uuid -3133085798917848476, id 455226854). Approved by pratheksha ("okay this looks fine", 3:22 PM 12-05).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d3_s01..s08.
 
 The decisions you make on Day 3 are the ones that are hardest to change in month 6.
