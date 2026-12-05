@@ -1,0 +1,213 @@
+{
+ "theme": "riso",
+ "handle": "pratheksha_g",
+ "issue": "No.03",
+ "series": "AI Builder Notes",
+ "slides": [
+  {
+   "ac": "cobalt",
+   "html": "<div class=cv><div class=k>A developer's field guide \u00b7 Dec 2026</div><h1>Microsoft Foundry, <i>explored.</i></h1><p>You may still call it <u>Azure AI Foundry</u>. Here's what's actually inside, and where to start.</p></div>",
+   "art": "<svg class=art style=\"left:0;top:0\" width=\"1080\" height=\"1350\" viewBox=\"0 0 1080 1350\">\n<defs><pattern id=\"h\" width=\"13\" height=\"13\" patternUnits=\"userSpaceOnUse\"><circle cx=\"6.5\" cy=\"6.5\" r=\"2.7\" fill=\"#1F2A44\" fill-opacity=\".28\"/></pattern></defs>\n<circle cx=\"820\" cy=\"1010\" r=\"250\" fill=\"#A9C8DA\"/><circle cx=\"840\" cy=\"1030\" r=\"250\" fill=\"url(#h)\"/>\n<g transform=\"translate(470,860)\" stroke=\"#1F2A44\" stroke-width=\"2.5\" stroke-linejoin=\"round\">\n<path d=\"M0 260 L230 170 L460 260 L230 350 Z\" fill=\"#E6BE6A\"/><path d=\"M0 260 V290 L230 380 V350 Z\" fill=\"#C79A3E\"/><path d=\"M460 260 V290 L230 380 V350 Z\" fill=\"#B88A30\"/>\n<path d=\"M0 170 L230 80 L460 170 L230 260 Z\" fill=\"#E28A72\"/><path d=\"M0 170 V200 L230 290 V260 Z\" fill=\"#C86E57\"/><path d=\"M460 170 V200 L230 290 V260 Z\" fill=\"#B4543B\"/>\n<path d=\"M0 80 L230 -10 L460 80 L230 170 Z\" fill=\"#3A5F94\"/><path d=\"M0 80 V110 L230 200 V170 Z\" fill=\"#2E4C78\"/><path d=\"M460 80 V110 L230 200 V170 Z\" fill=\"#253E63\"/></g>\n<g font-family=\"SM\" font-size=\"20\" fill=\"#1F2A44\" letter-spacing=\"1.5\"><text x=\"300\" y=\"955\">MODELS \u2500</text><text x=\"300\" y=\"1045\">AGENTS \u2500</text><text x=\"300\" y=\"1135\">TOOLS \u2500</text></g>\n<rect x=\"84\" y=\"1150\" width=\"150\" height=\"26\" fill=\"#E28A72\"/></svg>",
+   "css": ".cv{margin-top:70px}.k{font-family:'SM';font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:#2E4C78}h1{font-family:'SG';font-weight:700;font-size:132px;line-height:.92;letter-spacing:-.045em;margin-top:26px;text-shadow:6px 4px 0 #E28A7255}h1 i{font-family:'IS';font-weight:400;font-style:italic;letter-spacing:-.01em;color:#2E4C78;text-shadow:none}.cv p{font-size:31px;line-height:1.38;color:#4A5268;margin-top:34px;max-width:780px}.cv u{text-decoration-color:#E28A72;text-decoration-thickness:4px;text-underline-offset:5px}"
+  },
+  {
+   "ac": "coral",
+   "html": "<div class=lab>\u00a7 First, the name</div><h2>Same platform, <i>new name</i></h2>\n<div class=tl><div><span>2023</span>Azure AI Studio</div><div><span>2024</span>Azure AI Foundry</div><div class=now><span>now</span>Microsoft Foundry</div></div>\n<div class=dg><div class=res>Foundry resource <small>one Azure resource \u00b7 RBAC \u00b7 networking \u00b7 policy</small></div>\n<div class=pr>Projects</div><div class=tr><div>Models</div><div>Agents</div><div>Tools</div></div>\n<div class=gv>Observability &nbsp;\u00b7&nbsp; Evaluations &nbsp;\u00b7&nbsp; Governance</div></div>\n<div class=ft>Also renamed: Azure AI Services \u2192 <b>Foundry Tools</b>.</div>",
+   "css": ".tl{display:flex;margin-top:46px;border-top:2.5px solid #1F2A44}.tl>div{flex:1;padding-top:16px;font-size:28px;font-weight:600;position:relative}.tl>div:before{content:'';position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:#F3EEE4;border:2.5px solid #1F2A44}.tl .now:before{background:#E28A72}.tl span{display:block;font-family:'SM';font-weight:400;font-size:19px;color:#4A5268;margin-bottom:4px;text-transform:uppercase}.dg{margin-top:64px;border:2.5px solid #1F2A44;padding:22px}.res{font-size:30px;font-weight:700}.res small{display:block;font-family:'SM';font-size:18px;font-weight:400;color:#4A5268;margin-top:4px}.pr{margin-top:24px;border:2px dashed #1F2A44;padding:12px 18px;font-family:'SM';font-size:20px;text-transform:uppercase}.tr{display:flex;gap:14px;margin-top:14px}.tr div{flex:1;text-align:center;padding:56px 0;font-size:29px;font-weight:600;border:2px solid #1F2A44}.tr div:nth-child(1){background:#A9C8DA}.tr div:nth-child(2){background:#E28A72}.tr div:nth-child(3){background:#E6BE6A}.gv{margin-top:14px;background:#1F2A44;color:#F3EEE4;text-align:center;padding:14px;font-family:'SM';font-size:20px;text-transform:uppercase;letter-spacing:.05em}.ft{margin-top:44px;font-size:26px;color:#4A5268}"
+  },
+  {
+   "n": "01",
+   "kicker": "Models",
+   "title": "Start with the <i>catalog</i>",
+   "items": [
+    [
+     "Foundry Models catalog",
+     "10,000+ models from Microsoft, OpenAI, Anthropic, Meta and more.",
+     ""
+    ],
+    [
+     "Try before you build",
+     "Compare models side by side in the playground.",
+     ""
+    ],
+    [
+     "Model Router",
+     "Routes each request to a suitable model for you.",
+     ""
+    ],
+    [
+     "One project endpoint",
+     "Deploy once, call it with an OpenAI-compatible client.",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "02",
+   "kicker": "Agents",
+   "title": "Two ways to build <i>agents</i>",
+   "items": [
+    [
+     "Prompt agents",
+     "Declarative. Build in the portal or SDK, no app code to host.",
+     ""
+    ],
+    [
+     "Hosted agents",
+     "Your own code in a container, with a managed endpoint.",
+     "GA"
+    ],
+    [
+     "Bring your framework",
+     "Agent Framework, LangGraph or Semantic Kernel.",
+     ""
+    ],
+    [
+     "Voice agents",
+     "Real-time voice through Voice Live.",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "03",
+   "kicker": "Tools & knowledge",
+   "title": "Give agents <i>tools</i>",
+   "items": [
+    [
+     "Toolboxes",
+     "One MCP-compatible endpoint for all an agent's tools.",
+     "GA"
+    ],
+    [
+     "Tool Search",
+     "Finds the right toolbox tool at runtime.",
+     "Preview"
+    ],
+    [
+     "Memory",
+     "Agents can remember across conversations.",
+     "Preview"
+    ],
+    [
+     "Agent Skills",
+     "Reusable instructions and workflows.",
+     "Preview"
+    ]
+   ]
+  },
+  {
+   "n": "04",
+   "kicker": "Code",
+   "title": "Build it from <i>your editor</i>",
+   "items": [
+    [
+     "<code>azure-ai-projects</code> 2.x",
+     "One SDK for Python, JS/TS, C# and Java.",
+     ""
+    ],
+    [
+     "OpenAI-compatible calls",
+     "Use the OpenAI client against your project endpoint.",
+     ""
+    ],
+    [
+     "Azure Developer CLI",
+     "<code>azd</code> scaffolds, runs and deploys hosted agents.",
+     ""
+    ],
+    [
+     "VS Code toolkit",
+     "Build and debug agents locally.",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "05",
+   "kicker": "Quality",
+   "title": "Trace, evaluate, <i>monitor</i>",
+   "items": [
+    [
+     "Tracing",
+     "See every step and tool call of an agent run.",
+     ""
+    ],
+    [
+     "Evaluations",
+     "Quick evals in the playground, eval jobs from the SDK.",
+     ""
+    ],
+    [
+     "Monitoring dashboards",
+     "Watch quality and usage over time.",
+     "Preview"
+    ],
+    [
+     "Test before every change",
+     "Re-run evals when you swap models or prompts.",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "06",
+   "kicker": "Governance",
+   "title": "Enterprise <i>guardrails</i>, built in",
+   "items": [
+    [
+     "Microsoft Entra ID + RBAC",
+     "Who can build, deploy and call what.",
+     ""
+    ],
+    [
+     "Content filters",
+     "Screen prompts and outputs for harmful content.",
+     ""
+    ],
+    [
+     "Network isolation",
+     "Keep traffic on private networks.",
+     ""
+    ],
+    [
+     "Azure Policy",
+     "Enforce rules across every project.",
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "07",
+   "kicker": "Your first hour",
+   "title": "Try it <i>today</i>",
+   "items": [
+    [
+     "Open ai.azure.com",
+     "Create a Foundry project.",
+     ""
+    ],
+    [
+     "Deploy a model",
+     "Chat with it in the playground.",
+     ""
+    ],
+    [
+     "Build a prompt agent",
+     "Add a tool, test it in the portal.",
+     ""
+    ],
+    [
+     "Call it from code",
+     "<code>azure-ai-projects</code> + your project endpoint.",
+     ""
+    ]
+   ]
+  },
+  {
+   "ac": "mustard",
+   "html": "<div class=lab>\u00a7 Recap</div><h2>Microsoft Foundry in <i>one screen</i></h2>\n<div class=g><div>Models</div><div>Agents</div><div>Tools</div><div>SDK + azd</div><div>Evals</div><div>Governance</div></div>\n<div class=q><span>Your turn</span>What would you build first on Foundry: a RAG bot, a voice agent or a multi-agent workflow?</div>\n<div class=nx>\ud83d\udd16 Save for your next Azure project&nbsp;&nbsp;\u00b7&nbsp;&nbsp;Up next: chat assistant UI/UX checklist</div>",
+   "css": ".g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:46px}.g div{border:2.5px solid #1F2A44;padding:48px 22px;font-size:30px;font-weight:600}.g div:nth-child(1){background:#A9C8DA}.g div:nth-child(2){background:#E28A72}.g div:nth-child(3){background:#E6BE6A}.g div:nth-child(6){background:#A9B79C}.q{margin-top:50px;font-family:'IS';font-style:italic;font-size:50px;line-height:1.12}.q span{display:block;font-family:'SM';font-style:normal;font-size:20px;text-transform:uppercase;letter-spacing:.08em;color:#8E6A1C;margin-bottom:12px}.nx{margin-top:44px;font-family:'SM';font-size:20px;text-transform:uppercase;letter-spacing:.04em;background:#1F2A44;color:#F3EEE4;padding:18px 22px}"
+  }
+ ]
+}

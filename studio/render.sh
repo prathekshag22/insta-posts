@@ -5,7 +5,9 @@ set -euo pipefail
 POST="${1:?usage: studio/render.sh posts/<date-slug>}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 BUILD="$(mktemp -d)"
-N=$(python3 "$HERE/render_html.py" "$POST/post.json" "$BUILD")
+THEME=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('theme','editorial'))" "$POST/post.json")
+if [ "$THEME" = "riso" ]; then R=render_riso.py; else R=render_html.py; fi
+N=$(python3 "$HERE/$R" "$POST/post.json" "$BUILD")
 if [ "$N" -gt 10 ]; then echo "ERROR: $N slides. Instagram's API allows max 10 per carousel." >&2; exit 1; fi
 CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
 mkdir -p "$POST/slides"
