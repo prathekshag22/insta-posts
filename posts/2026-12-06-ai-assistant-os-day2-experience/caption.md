@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Sun 2026-12-06 18:00 IST.
+Status: SCHEDULED Sun 2026-12-06 18:00 IST (Metricool uuid -1039779296964295969, id 455222164). Approved by pratheksha ("ok", 3:15 PM 12-05).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d2_s01..s08.
 
 Most AI apps get designed screen by screen. The good ones are designed journey first.

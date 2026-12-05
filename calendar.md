@@ -5,7 +5,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | Date | Day | Post | Status | Metricool uuid | Results (after 48h) |
 |---|---|---|---|---|---|
 | 2026-12-05 | Sat | Building OS Day 1: What are we building? (`posts/2026-12-06-ai-assistant-os-day1-scope`) | scheduled 18:00 | -4609847402337646420 | |
-| 2026-12-06 | Sun | Building OS Day 2: How will people use it? | to design | | |
+| 2026-12-06 | Sun | Building OS Day 2: How will people use it? (`posts/2026-12-06-ai-assistant-os-day2-experience`) | scheduled 18:00 | -1039779296964295969 | |
 | 2026-12-07 | Mon | Building OS Day 3: What's the shape of the system? | to design | | |
 | 2026-12-08 | Tue | Building OS Day 4: How does the AI work? | to design | | |
 | 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? | to design | | |
