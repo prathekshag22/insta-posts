@@ -11,7 +11,8 @@ Read this whole file before any posting work. Also read `docs/playbook.md` for h
 5. **Host images in this repo** (public raw URLs). Never use third-party image hosts.
 6. **Post only on Saturday, Sunday, Tuesday and Thursday.** Pick the hour with Metricool `getBestTimeToPostByNetwork`. Text says "Up next", never "Tomorrow".
 7. **Remind pratheksha** the day before a posting day if no approved post is queued. A scheduled task does this check.
-8. **Never schedule without her approval of that specific post** (slides + caption + time). Approval for one post doesn't cover the next.
+8. **Keep a local copy.** Everything Instagram-related (slides, captions, .md files) also goes to `C:\Users\prath\OneDrive\Desktop\Insta-post` on her PC.
+9. **Never schedule without her approval of that specific post** (slides + caption + time). Approval for one post doesn't cover the next.
 
 ## Hard platform limits (checked Dec 2026)
 - **Max 10 slides per carousel through the API** ([Meta docs](https://developers.facebook.com/docs/instagram-platform/content-publishing/), also Metricool's limit). The app allows 20, but scheduled posts fail above 10. `studio/render.sh` refuses more than 10.
@@ -28,7 +29,8 @@ Read this whole file before any posting work. Also read `docs/playbook.md` for h
 7. **QA checklist.** Run the "Before you show it" list in the playbook.
 8. **Get approval.** Show the preview, the cover, the caption and the proposed time. Wait for an explicit yes.
 9. **Publish.** Commit the slides and push. Schedule via Metricool `createScheduledPost` with the `raw.githubusercontent.com/prathekshag22/insta-posts/main/posts/<folder>/slides/slide_NN.png` URLs and alt text for each slide. Set `instagramData.isAiGenerated` to true (she chose to keep the label).
-10. **Log it.** Add the status line + Metricool uuid at the top of `caption.md` and mark it in `calendar.md`.
+10. **Log it + mirror locally.** Copy the post folder and any changed .md files to pratheksha's PC folder `C:\Users\prath\OneDrive\Desktop\Insta-post` (same layout as this repo) through the device folder tools.
+    Also log it: Add the status line + Metricool uuid at the top of `caption.md` and mark it in `calendar.md`.
 11. **Fix after scheduling?** Render to new file names (e.g. `slide_03b.png`), because raw URLs are cached. Then `updateScheduledPost` with the full post.
 
 ## Repo layout
