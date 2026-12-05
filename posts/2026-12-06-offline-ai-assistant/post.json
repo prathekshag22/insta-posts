@@ -1,0 +1,193 @@
+{
+ "handle": "pratheksha_g",
+ "series": "AI Builder Notes \u00b7 Vol. 02",
+ "slides": [
+  {
+   "ac": "blue",
+   "html": "<div class=cv><div class=k>A builder's checklist \u00b7 2026</div><h1>Build an AI assistant that runs <i>offline</i></h1><p>No cloud. No API bill. Your data never leaves the device.</p></div>",
+   "art": "<svg class=art style=\"left:0;bottom:0\" width=\"1080\" height=\"700\" viewBox=\"0 0 1080 700\"><path d=\"M540 700 L540 360 C540 200 670 100 810 100 C950 100 1080 200 1080 360 L1080 700 Z\" fill=\"#9DB0C2\" opacity=\".7\"/><circle cx=\"240\" cy=\"580\" r=\"150\" fill=\"#A9B79C\" opacity=\".6\"/><circle cx=\"450\" cy=\"330\" r=\"44\" fill=\"#D49A7A\" opacity=\".7\"/>\n<g fill=\"none\" stroke=\"#2A2825\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M640 330 H980 C990 330 996 336 996 346 V548 H624 V346 C624 336 630 330 640 330 Z\" fill=\"#F3EDE3\"/><path d=\"M590 548 H1030 L1012 580 H608 Z\" fill=\"#F3EDE3\"/><rect x=\"760\" y=\"390\" width=\"100\" height=\"100\" rx=\"10\" fill=\"#DDBB7B\" fill-opacity=\".55\"/><path d=\"M780 390 V372 M810 390 V372 M840 390 V372 M780 490 V508 M810 490 V508 M840 490 V508 M760 410 H742 M760 440 H742 M760 470 H742 M860 410 H878 M860 440 H878 M860 470 H878\"/><text x=\"810\" y=\"448\" text-anchor=\"middle\" font-family=\"DM\" font-weight=\"600\" font-size=\"24\" fill=\"#2A2825\" stroke=\"none\">LLM</text>\n<path d=\"M900 230 C 930 200, 980 200, 1000 235 M915 250 C 935 232, 965 232, 980 255\" stroke=\"#A65A3A\" stroke-width=\"3\"/><path d=\"M890 200 L1010 290\" stroke=\"#A65A3A\" stroke-width=\"3.5\"/></g>\n<path d=\"M110 690 C260 610 380 680 540 620\" stroke=\"#2A2825\" stroke-width=\"1.6\" fill=\"none\" opacity=\".6\"/></svg><div class=note style=\"left:110px;bottom:300px;transform:rotate(-6deg);color:#4B6680\">no wifi needed \u270e</div>",
+   "css": ".cv{margin-top:110px}.k{font-size:22px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#4B6680}h1{font-family:'IS';font-weight:400;font-size:136px;line-height:.92;letter-spacing:-.02em;margin-top:26px}h1 i{color:#A65A3A}.cv p{font-size:30px;line-height:1.4;color:#5E584F;margin-top:34px;max-width:600px}"
+  },
+  {
+   "ac": "sage",
+   "html": "<div class=kick>Before you start</div><h2>Is offline the <i>right</i> call?</h2>\n<div class=cols><div><h3>You gain</h3><ul><li>Privacy by design</li><li>Works air-gapped and in the field</li><li>Zero per-token cost</li><li>No network latency</li></ul></div>\n<div><h3>You trade</h3><ul><li>Smaller, less capable models</li><li>Hardware limits on users' devices</li><li>You ship and update the model</li><li>Big first download</li></ul></div></div>\n<div class=rule>Great fit: regulated data, field apps, personal tools.</div>",
+   "art": "<svg class=art style=\"right:-150px;top:-110px\" width=\"560\" height=\"520\" viewBox=\"0 0 560 520\"><path d=\"M300 40 C450 40 540 160 510 300 C480 440 330 500 220 430 C110 360 100 210 170 120 C210 70 250 40 300 40 Z\" fill=\"#DDBB7B\" opacity=\".5\"/></svg>",
+   "css": ".cols{display:flex;gap:40px;margin-top:60px}.cols>div{flex:1;border-top:1.8px solid #2A2825;padding-top:24px}.cols h3{font-family:'IS';font-style:italic;font-weight:400;font-size:52px;color:var(--acd)}.cols>div+div h3{color:#A65A3A}.cols ul{list-style:none;margin-top:16px}.cols li{font-size:31px;line-height:1.3;padding:24px 0;border-bottom:1.5px solid #2A282533}.rule{margin-top:80px;font-family:'IS';font-style:italic;font-size:44px;line-height:1.15;color:#2A2825}"
+  },
+  {
+   "n": "01",
+   "kicker": "Hardware \u00b7 Models",
+   "title": "Size the <i>hardware</i>, pick the model",
+   "items": [
+    [
+     "Size the RAM / VRAM",
+     "An 8B model at 4-bit needs roughly 6 GB with context."
+    ],
+    [
+     "Match size to device",
+     "1\u20134B for phones, 7\u201314B for laptops, more for workstations."
+    ],
+    [
+     "Open-weight, license checked",
+     "Llama, Qwen, Gemma, Mistral, Phi. Commercial terms differ."
+    ],
+    [
+     "Test on YOUR tasks",
+     "Public leaderboards won't tell you how it does on your data."
+    ]
+   ],
+   "note": [
+    "start here \u2193",
+    "right:96px;top:452px"
+   ]
+  },
+  {
+   "n": "02",
+   "kicker": "Runtime",
+   "title": "Quantize, then <i>run</i> it",
+   "items": [
+    [
+     "Quantize to 4 or 8 bit",
+     "GGUF files, e.g. Q4_K_M, cut size ~4x with small quality loss."
+    ],
+    [
+     "Desktop runtimes",
+     "<code>llama.cpp</code>, Ollama or LM Studio as a local server."
+    ],
+    [
+     "Apple Silicon",
+     "MLX makes full use of unified memory."
+    ],
+    [
+     "Apps and mobile",
+     "ONNX Runtime or ExecuTorch embedded in your app."
+    ]
+   ]
+  },
+  {
+   "n": "03",
+   "kicker": "Local RAG",
+   "title": "Search your files, <i>locally</i>",
+   "items": [
+    [
+     "Local embedding model",
+     "Small models like nomic-embed or bge run fast on CPU."
+    ],
+    [
+     "Embedded vector store",
+     "SQLite + sqlite-vec, LanceDB or Chroma. No server."
+    ],
+    [
+     "Index incrementally",
+     "Watch folders and re-embed only what changed."
+    ],
+    [
+     "Keep context tight",
+     "Small models lose focus on long prompts. Retrieve less, better."
+    ]
+   ]
+  },
+  {
+   "n": "04",
+   "kicker": "Voice & vision",
+   "title": "Add <i>senses</i>, on-device",
+   "items": [
+    [
+     "Speech to text",
+     "<code>whisper.cpp</code> transcribes locally, even on phones."
+    ],
+    [
+     "Text to speech",
+     "Lightweight local voices like Piper."
+    ],
+    [
+     "Small vision models",
+     "Read screenshots, photos and scanned docs offline."
+    ],
+    [
+     "Keep it optional",
+     "Download extra models only when the user turns them on."
+    ]
+   ]
+  },
+  {
+   "n": "05",
+   "kicker": "Tools",
+   "title": "Let it act, <i>safely</i>",
+   "items": [
+    [
+     "Constrain the output",
+     "JSON schema or grammar mode keeps tool calls valid."
+    ],
+    [
+     "Local tools only",
+     "Files, notes, calendar, a local database."
+    ],
+    [
+     "Sandbox file and shell access",
+     "Allow-list folders and commands."
+    ],
+    [
+     "Confirm before changes",
+     "Show what will be edited or deleted, then ask."
+    ]
+   ]
+  },
+  {
+   "n": "06",
+   "kicker": "Speed",
+   "title": "Make it feel <i>fast</i>",
+   "note": [
+    "users feel this first",
+    "right:96px;top:350px"
+   ],
+   "items": [
+    [
+     "Stream every token",
+     "Perceived speed matters more than raw speed."
+    ],
+    [
+     "Keep the model warm",
+     "Preload on launch instead of on the first question."
+    ],
+    [
+     "Cache the system prompt",
+     "Reuse the KV cache across turns."
+    ],
+    [
+     "Test on the slowest device",
+     "Track time to first token and tokens per second."
+    ]
+   ]
+  },
+  {
+   "n": "07",
+   "kicker": "Privacy \u00b7 Shipping",
+   "title": "Keep it <i>private</i>, keep it fresh",
+   "items": [
+    [
+     "Encrypt chats at rest",
+     "Use the OS keychain for keys."
+    ],
+    [
+     "Telemetry is opt-in",
+     "Nothing leaves the device unless the user says yes."
+    ],
+    [
+     "Model as a separate download",
+     "Checksum it, check disk space, resume broken downloads."
+    ],
+    [
+     "Version models and prompts",
+     "Update over the air when the device is online."
+    ]
+   ]
+  },
+  {
+   "ac": "blue",
+   "html": "<div class=kick>Recap</div><h2>Your offline AI assistant <i>checklist</i></h2>\n<ol class=rc><li>Hardware &amp; model</li><li>Runtime</li><li>Local RAG</li><li>Voice &amp; vision</li><li>Safe tools</li><li>Speed</li><li>Privacy &amp; shipping</li></ol>\n<div class=sv><div class=b>Save this for your next build.</div><div class=s>And send it to the friend who won't put their data in the cloud.</div></div>\n<div class=nx><span>Up next</span>Exploring <i>Azure AI Foundry</i> as a developer</div>",
+   "art": "<svg class=art style=\"right:-260px;bottom:-200px\" width=\"600\" height=\"560\" viewBox=\"0 0 600 560\"><path d=\"M330 40 C480 50 570 180 530 320 C490 460 330 520 220 450 C110 380 110 220 180 130 C220 80 270 36 330 40 Z\" fill=\"#DDBB7B\" opacity=\".5\"/><circle cx=\"200\" cy=\"420\" r=\"80\" fill=\"#9DB0C2\" opacity=\".5\"/></svg>",
+   "css": ".rc{margin-top:46px;columns:2;column-gap:30px;list-style:none;counter-reset:c;max-width:820px}.rc li{counter-increment:c;font-size:30px;font-weight:500;padding:12px 0;border-bottom:1.5px solid #2A282533;break-inside:avoid}.rc li:before{content:counter(c,decimal-leading-zero) '  ';font-family:'IS';font-style:italic;color:#4B6680;font-size:30px}.sv{margin-top:70px}.sv .b{font-family:'IS';font-size:72px;line-height:1;max-width:720px}.sv .s{font-size:27px;color:#5E584F;margin-top:18px;max-width:640px;line-height:1.4}.nx{margin-top:60px;font-family:'IS';font-size:44px;line-height:1.15;max-width:760px}.nx span{display:block;font-family:'DM';font-size:20px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#4B6680;margin-bottom:10px}.nx i{color:#A65A3A}"
+  }
+ ]
+}

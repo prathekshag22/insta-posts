@@ -1,0 +1,8 @@
+{
+ "handle": "pratheksha_g",
+ "series": "AI Builder Notes · Vol. NN",
+ "_notes": "Max 10 slides. Slide 1 = hook cover (custom html). Slide 2 = context/diagram (custom html). Then up to 7 checklist slides. Last = recap + save CTA + 'Up next'. Checklist slide keys: n, kicker, title (wrap 1 accent word in <i>), items [[title, one-line detail]] x4, optional note [text, css position], optional ac (sage|clay|blue|ochre|rose). Copy a real post.json from posts/ as the starting point.",
+ "slides": [
+  {"n": "01", "kicker": "Topic", "title": "Do the <i>thing</i> first", "items": [["Point one", "One short, verifiable line."], ["Point two", "..."], ["Point three", "..."], ["Point four", "..."]]}
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "handle": "pratheksha_g",
+ "series": "AI Builder Notes \u00b7 Vol. 01",
+ "slides": [
+  {
+   "ac": "sage",
+   "html": "<div class=cv><div class=k>A builder's checklist \u00b7 2026</div><h1>Ship an <i>AI assistant</i> inside your app</h1><p>Everything to plan before you add a cloud AI copilot to your dashboard or product.</p></div>",
+   "art": "<svg class=art style=\"left:0;bottom:0\" width=\"1080\" height=\"700\" viewBox=\"0 0 1080 700\"><path d=\"M560 700 L560 330 C560 170 690 70 830 70 C970 70 1080 170 1080 330 L1080 700 Z\" fill=\"#A9B79C\" opacity=\".7\"/><circle cx=\"250\" cy=\"560\" r=\"150\" fill=\"#D49A7A\" opacity=\".55\"/><circle cx=\"470\" cy=\"300\" r=\"46\" fill=\"#DDBB7B\" opacity=\".7\"/>\n<g fill=\"none\" stroke=\"#2A2825\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"620\" y=\"300\" width=\"400\" height=\"290\" rx=\"16\" fill=\"#F3EDE3\"/><path d=\"M620 340 H1020\"/><circle cx=\"645\" cy=\"320\" r=\"5\"/><circle cx=\"665\" cy=\"320\" r=\"5\"/><circle cx=\"685\" cy=\"320\" r=\"5\"/><path d=\"M650 540 V470 M690 540 V430 M730 540 V490 M770 540 V400 M810 540 V450\" stroke-width=\"10\" stroke=\"#9DB0C2\"/><path d=\"M640 555 H850\"/>\n<path d=\"M560 230 H780 C795 230 805 240 805 255 V310 C805 325 795 335 780 335 H640 L605 365 L612 335 H585 C570 335 560 325 560 310 Z\" fill=\"#F3EDE3\" transform=\"translate(230,30)\"/><path d=\"M820 300 H990 M820 322 H950\" stroke-width=\"3\" stroke=\"#A65A3A\"/></g>\n<path d=\"M120 690 C260 610 380 680 540 620\" stroke=\"#2A2825\" stroke-width=\"1.6\" fill=\"none\" opacity=\".6\"/></svg><div class=note style=\"left:110px;bottom:300px;transform:rotate(-6deg)\">save it, build it \u270e</div>",
+   "css": ".cv{margin-top:110px}.k{font-size:22px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#5F7351}h1{font-family:'IS';font-weight:400;font-size:150px;line-height:.92;letter-spacing:-.02em;margin-top:26px}h1 i{color:#A65A3A}.cv p{font-size:30px;line-height:1.4;color:#5E584F;margin-top:34px;max-width:600px}"
+  },
+  {
+   "ac": "clay",
+   "html": "<div class=kick>The big picture</div><h2>How the pieces <i>connect</i></h2>\n<div class=fl><div class=bx style=\"background:#9DB0C266\">Your app or dashboard<small>chat panel, streaming UI</small></div><div class=ar>\u2193</div>\n<div class=bx style=\"background:#D49A7A66\">Your backend API<small>auth, rate limits, API keys</small></div><div class=ar>\u2193</div>\n<div class=bx style=\"background:#A9B79C66\">Orchestrator<small>prompts, memory, tool routing</small></div><div class=ar>\u2193</div>\n<div class=tri><div class=bx>LLM API<small>hosted model</small></div><div class=bx>Tools \u00b7 MCP<small>your APIs</small></div><div class=bx>Vector DB<small>your docs</small></div></div></div>\n<div class=rule>The browser never talks to the model directly.</div>",
+   "art": "<svg class=art style=\"right:-140px;top:-120px\" width=\"560\" height=\"520\" viewBox=\"0 0 560 520\"><path d=\"M300 40 C450 40 540 160 510 300 C480 440 330 500 220 430 C110 360 100 210 170 120 C210 70 250 40 300 40 Z\" fill=\"#D8AFA6\" opacity=\".55\"/></svg><div class=note style=\"right:50px;top:610px;transform:rotate(5deg)\">keys live here \u2190</div>",
+   "css": ".fl{margin-top:46px;max-width:740px}.bx{border:1.8px solid #2A2825;border-radius:18px;padding:22px 30px;font-size:31px;font-weight:600}.bx small{display:block;font-weight:400;font-size:22px;color:#5E584F;margin-top:4px}.ar{font-family:'IS';font-size:40px;text-align:center;line-height:1.1;margin:4px 0;color:#7a7368}.tri{display:flex;gap:16px}.tri .bx{flex:1;text-align:center;font-size:27px;padding:20px 8px}.rule{margin-top:40px;font-family:'IS';font-style:italic;font-size:44px;line-height:1.15;color:#A65A3A}"
+  },
+  {
+   "n": "01",
+   "kicker": "Scope \u00b7 Models",
+   "title": "Define the <i>job</i>, pick the model",
+   "items": [
+    [
+     "Pick 2\u20133 high-value use cases",
+     "Q&A over data, in-app actions, summaries."
+    ],
+    [
+     "Set success metrics",
+     "Task completion, deflection rate, time saved, thumbs-up %."
+    ],
+    [
+     "Hosted LLM API",
+     "Direct, or via Azure AI Foundry, Bedrock or Vertex."
+    ],
+    [
+     "Route by task",
+     "Small model for simple asks, frontier for reasoning."
+    ]
+   ],
+   "note": [
+    "start here \u2193",
+    "right:96px;top:452px"
+   ]
+  },
+  {
+   "n": "02",
+   "kicker": "Backend",
+   "title": "Keep the <i>brain</i> server-side",
+   "items": [
+    [
+     "API keys never ship to the client",
+     "Proxy every call through your own backend."
+    ],
+    [
+     "Pass the user's identity along",
+     "Every request carries user, tenant and role."
+    ],
+    [
+     "Quotas and rate limits",
+     "Per user and per org, so one tab can't burn your budget."
+    ],
+    [
+     "Stream responses",
+     "SSE or WebSockets. First token in under ~1s feels instant."
+    ]
+   ],
+   "note": [
+    "the one people skip",
+    "right:96px;top:452px"
+   ]
+  },
+  {
+   "n": "03",
+   "kicker": "Knowledge \u00b7 RAG",
+   "title": "Ground it in <i>your data</i>",
+   "items": [
+    [
+     "Chunk, embed, index",
+     "Docs, tickets, KB articles into a vector store."
+    ],
+    [
+     "Use hybrid search",
+     "Keyword + vector + rerank (<code>pgvector</code>, AI Search)."
+    ],
+    [
+     "Permission-aware retrieval",
+     "Filter by tenant and role BEFORE results reach the model."
+    ],
+    [
+     "Cite sources",
+     "Show where each answer came from. Builds trust fast."
+    ]
+   ]
+  },
+  {
+   "n": "04",
+   "kicker": "Actions",
+   "title": "Let it <i>do</i>, not just chat",
+   "items": [
+    [
+     "Tool / function calling",
+     "Expose your APIs as typed tools with JSON schemas."
+    ],
+    [
+     "MCP for reusable integrations",
+     "One Model Context Protocol server, many assistants."
+    ],
+    [
+     "Run with the user's permissions",
+     "Never with an admin service account."
+    ],
+    [
+     "Confirm before writes",
+     "Deletes, payments, emails: show a preview, ask first."
+    ]
+   ]
+  },
+  {
+   "n": "05",
+   "kicker": "Dashboard UX",
+   "title": "Make it feel <i>native</i>",
+   "items": [
+    [
+     "Context-aware by default",
+     "Knows the current page, filters and selected record."
+    ],
+    [
+     "Answer with UI, not walls of text",
+     "Render charts, tables and deep links into your app."
+    ],
+    [
+     "Stop, retry, edit",
+     "Plus suggested prompts for the empty state."
+    ],
+    [
+     "Feedback on every answer",
+     "\ud83d\udc4d / \ud83d\udc4e + optional comment, wired to your logs."
+    ]
+   ]
+  },
+  {
+   "n": "06",
+   "kicker": "Security",
+   "title": "Guardrails <i>before</i> launch",
+   "items": [
+    [
+     "Treat retrieved text as untrusted",
+     "Docs, emails and tool output can carry prompt injection."
+    ],
+    [
+     "Validate structured output",
+     "Check JSON against a schema before acting on it."
+    ],
+    [
+     "PII handling",
+     "Redact sensitive fields, set log retention, honor deletes."
+    ],
+    [
+     "Audit everything",
+     "Who asked what, which tools ran, what changed."
+    ]
+   ],
+   "note": [
+    "non-negotiable",
+    "right:96px;top:452px"
+   ]
+  },
+  {
+   "n": "07",
+   "kicker": "Quality \u00b7 Launch",
+   "title": "Measure it, then <i>ship</i>",
+   "items": [
+    [
+     "Build a golden test set",
+     "50\u2013200 real questions, re-run on every change."
+    ],
+    [
+     "Trace cost and latency",
+     "Tokens and $ per user, p95 latency, tool errors."
+    ],
+    [
+     "Feature flag + beta cohort",
+     "Start with friendly users, then widen."
+    ],
+    [
+     "Review failed chats weekly",
+     "Every failure becomes a new eval case."
+    ]
+   ]
+  },
+  {
+   "ac": "sage",
+   "html": "<div class=kick>Recap</div><h2>Your cloud AI assistant <i>checklist</i></h2>\n<ol class=rc><li>Scope &amp; model</li><li>Backend</li><li>Your data</li><li>Actions</li><li>Native UX</li><li>Guardrails</li><li>Measure &amp; ship</li></ol>\n<div class=sv><div class=b>Save this for your next build.</div><div class=s>And send it to the friend who keeps saying \u201cwe should add AI.\u201d</div></div>\n<div class=nx><span>Up next</span>An <i>offline</i> AI assistant that runs fully on-device</div>",
+   "art": "<svg class=art style=\"right:-260px;bottom:-200px\" width=\"600\" height=\"560\" viewBox=\"0 0 600 560\"><path d=\"M330 40 C480 50 570 180 530 320 C490 460 330 520 220 450 C110 380 110 220 180 130 C220 80 270 36 330 40 Z\" fill=\"#DDBB7B\" opacity=\".5\"/><circle cx=\"200\" cy=\"420\" r=\"80\" fill=\"#9DB0C2\" opacity=\".5\"/></svg>",
+   "css": ".rc{margin-top:46px;columns:2;column-gap:30px;list-style:none;counter-reset:c;max-width:820px}.rc li{counter-increment:c;font-size:30px;font-weight:500;padding:12px 0;border-bottom:1.5px solid #2A282533;break-inside:avoid}.rc li:before{content:counter(c,decimal-leading-zero) '  ';font-family:'IS';font-style:italic;color:#5F7351;font-size:30px}.sv{margin-top:70px}.sv .b{font-family:'IS';font-size:72px;line-height:1;max-width:720px}.sv .s{font-size:27px;color:#5E584F;margin-top:18px;max-width:640px;line-height:1.4}.nx{margin-top:60px;font-family:'IS';font-size:44px;line-height:1.15;max-width:760px}.nx span{display:block;font-family:'DM';font-size:20px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#5F7351;margin-bottom:10px}.nx i{color:#A65A3A}"
+  }
+ ]
+}
