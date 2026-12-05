@@ -18,12 +18,16 @@ Developers, AI engineers and tech-curious builders. Tone: a senior engineer expl
 
 Use **interaction cues**: small handwritten notes ("start here", "the one people skip", "non-negotiable"), swipe arrows, a question in the caption, and a recap made for screenshots.
 
-## House design system (don't drift from it)
+## Design source
+The default is **Canva, using top-rated designs that fit the use case** (pratheksha's rule, Dec 2026). For each post, pick the strongest carousel style for that content type, such as a checklist, explainer, tool tour or comparison. Keep it subtle, artistic and human-made looking. Vary styles between posts so the feed doesn't get repetitive. The systems below are the in-repo fallback templates.
+
+## Fallback design system: editorial (`render_html.py`)
 - **Background:** warm paper `#F3EDE3` with light grain. Ink `#2A2825`, muted text `#5E584F`.
 - **Accents (muted, one per slide, rotating):** sage `#A9B79C`, clay `#D49A7A`, dusty blue `#9DB0C2`, ochre `#DDBB7B`, rose `#D8AFA6`. Darker text versions are in `studio/render_html.py`.
 - **Type:** Instrument Serif for headlines (one *italic accent word*), DM Sans for body, Caveat for handwritten notes. No more than 3 fonts.
 - **Art:** soft organic blobs, thin hand-drawn ink lines, large italic slide numbers, hand-drawn checkboxes, line-drawn objects (windows, laptops, chat bubbles).
-- **Banned:** neon, glows, dark mode, gradient text, glass cards, 3D renders, robot or brain imagery, and other brands' logos or UI.
+- **Second fallback theme:** `riso` (`render_riso.py`, set `"theme": "riso"`), a Swiss-grid risograph look with muted cobalt, coral and mustard, halftone dots and mono labels.
+- **Banned (any tool, Canva included):** neon, glows, dark mode, gradient text, glass cards, 3D renders, robot or brain imagery, and other brands' logos or UI.
 
 ## Caption formula
 ```

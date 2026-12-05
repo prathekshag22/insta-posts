@@ -7,12 +7,13 @@ Read this whole file before any posting work. Also read `docs/playbook.md` for h
 1. **Publish through Claude's Instagram connection.** Use the Metricool connector: brand `pratheksha_g`, blogId `8273777`, timezone `Asia/Calcutta`.
 2. **Only genuine, current content.** Every fact, tool, product name, feature and number must be real and available today. Web-search anything that could have changed, and record the source links in `sources.md`. Never invent stats, quotes, features or releases. If you're unsure, leave it out.
 3. **Creative, interactive, artistic, with subtle colours.** Use the editorial house style in `docs/playbook.md`. Every post needs a hook, swipe flow, a question for comments and a save CTA.
-4. **Must not look AI-generated.** No black-and-neon, glow gradients, glassmorphism, robot/brain stock imagery or emoji-heavy slides.
-5. **Host images in this repo** (public raw URLs). Never use third-party image hosts.
-6. **Post only on Saturday, Sunday, Tuesday and Thursday.** Pick the hour with Metricool `getBestTimeToPostByNetwork`. Text says "Up next", never "Tomorrow".
-7. **Remind pratheksha** the day before a posting day if no approved post is queued. A scheduled task does this check.
-8. **Keep a local copy.** Everything Instagram-related (slides, captions, .md files) also goes to `C:\Users\prath\OneDrive\Desktop\Insta-post` on her PC.
-9. **Never schedule without her approval of that specific post** (slides + caption + time). Approval for one post doesn't cover the next.
+4. **Design in Canva with top-rated, use-case-fit designs.** Every post uses the Canva connector, starting from designs/templates that are highly rated and suited to that content type (e.g. educational tech carousels, checklists, explainers). Follow the subtle/artistic look and rules 3 and 5. Export each page as a 1080x1350 PNG. Use the in-repo `studio/` renderer only as a fallback if Canva is unavailable, and tell pratheksha when that happens.
+5. **Must not look AI-generated.** No black-and-neon, glow gradients, glassmorphism, robot/brain stock imagery or emoji-heavy slides.
+6. **Host images in this repo** (public raw URLs). Never use third-party image hosts.
+7. **Post only on Saturday, Sunday, Tuesday and Thursday.** Pick the hour with Metricool `getBestTimeToPostByNetwork`. Text says "Up next", never "Tomorrow".
+8. **Remind pratheksha** the day before a posting day if no approved post is queued. A scheduled task does this check.
+9. **Keep a local copy.** Everything Instagram-related (slides, captions, .md files) also goes to `C:\Users\prath\OneDrive\Desktop\Insta-post` on her PC.
+10. **Never schedule without her approval of that specific post** (slides + caption + time). Approval for one post doesn't cover the next.
 
 ## Hard platform limits (checked Dec 2026)
 - **Max 10 slides per carousel through the API** ([Meta docs](https://developers.facebook.com/docs/instagram-platform/content-publishing/), also Metricool's limit). The app allows 20, but scheduled posts fail above 10. `studio/render.sh` refuses more than 10.
@@ -23,8 +24,8 @@ Read this whole file before any posting work. Also read `docs/playbook.md` for h
 1. **Pick the topic.** Take the next item in `calendar.md`, or a topic she sends.
 2. **Research.** Web-search the topic and save links to `posts/<YYYY-MM-DD>-<slug>/sources.md`. Prefer official docs, release notes and changelogs.
 3. **Outline.** Use the carousel structure in `docs/playbook.md` (hook → context → up to 7 checklist slides → recap/CTA).
-4. **Write the spec.** Copy the closest existing `posts/*/post.json` (or `studio/templates/post.template.json`) to the new folder and fill it in. One idea per slide, 4 items per checklist slide, one short line each.
-5. **Render.** Run `studio/render.sh posts/<folder>`. Open `preview.png` and fix any overlap, overflow or empty-looking slide before showing it.
+4. **Write the slide text.** One idea per slide, 4 items per checklist slide, one short line each. Save it in `posts/<folder>/slides.md`.
+5. **Design in Canva.** Use Canva `create-design` (format "Instagram Post (Portrait)") with the exact slide text and a brief that asks for a top-rated, use-case-fit carousel style that's subtle and artistic. Then check every page with `read-design`, fix text or layout with `edit-design`, and export the PNGs into `posts/<folder>/slides/`. Make `preview.png` and check that Canva didn't change any wording or facts. Fallback only: `studio/render.sh posts/<folder>`.
 6. **Write the caption.** Put it in `posts/<folder>/caption.md` using the caption formula in the playbook.
 7. **QA checklist.** Run the "Before you show it" list in the playbook.
 8. **Get approval.** Show the preview, the cover, the caption and the proposed time. Wait for an explicit yes.
