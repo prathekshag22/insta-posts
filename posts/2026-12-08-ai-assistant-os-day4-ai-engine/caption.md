@@ -1,7 +1,7 @@
 Status: DRAFT, awaiting approval. Proposed Tue 2026-12-08 18:00 IST.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d4_s01..s08.
 
-Calling an LLM API takes 5 lines of code. Making it feel reliable takes everything on these slides.
+Calling an LLM API takes a few lines of code. Making it feel reliable takes everything on these slides.
 
 Day 4 of 7 of the Cloud AI Assistant Building OS: how does the AI actually work?
 
