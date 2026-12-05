@@ -8,7 +8,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-06 | Sun | Building OS Day 2: How will people use it? (`posts/2026-12-06-ai-assistant-os-day2-experience`) | scheduled 18:00 | -1039779296964295969 | |
 | 2026-12-07 | Mon | Building OS Day 3: What's the shape of the system? (`posts/2026-12-07-ai-assistant-os-day3-system`) | scheduled 18:00 | -3133085798917848476 | |
 | 2026-12-08 | Tue | Building OS Day 4: How does the AI work? (`posts/2026-12-08-ai-assistant-os-day4-ai-engine`) | scheduled 18:00 | 1936743540482655191 | |
-| 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? | to design | | |
+| 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? (`posts/2026-12-09-ai-assistant-os-day5-knowledge-tools`) | awaiting approval, 18:00 | | |
 | 2026-12-10 | Thu | Building OS Day 6: Is it ready for real users? | to design | | |
 | 2026-12-11 | Fri | Building OS Day 7: How do we launch and keep it healthy? | to design | | |
 
