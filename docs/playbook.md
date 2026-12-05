@@ -21,6 +21,8 @@ Use **interaction cues**: small handwritten notes ("start here", "the one people
 ## Design source
 The default is **Figma, in the minimal style** (pratheksha, Dec 2026, after finding the riso and Canva looks "too much design"). Minimal style: background `#F7F5F0`, ink `#1E1E1C`, muted text `#66655F`, one accent `#3F5E55`, Instrument Sans, small uppercase section label + `NN/10` page number, thin rules between items, handle bottom-left, "Swipe →" bottom-right, no illustrations or icons. Reference file: Figma `hBlcgMxp1cY3KyeEURLePP` (post 5). Canva is the second choice. The systems below are the in-repo fallback templates.
 
+**Colourful architecture style (pratheksha's pick, Dec 2026, after calling minimal "dull"):** soft coloured boxes with a matching darker border, a small uppercase category label, numbered badges on arrows, and a colour legend. Colour = component type: blue `#3A6EA5`/`#E4EEFA`, green `#2F7A55`/`#E3F1E8`, coral `#C0583F`/`#FBE6DF`, violet `#6B52B0`/`#ECE7F8`, amber `#A8741A`/`#FBF0D9`, on `#FBF9F4`. Colourful, never neon. Reference: Figma `hBlcgMxp1cY3KyeEURLePP` frames `p6v2_slide_1/2`. Ask her which style she wants before designing a new post.
+
 ## Fallback design system: editorial (`render_html.py`)
 - **Background:** warm paper `#F3EDE3` with light grain. Ink `#2A2825`, muted text `#5E584F`.
 - **Accents (muted, one per slide, rotating):** sage `#A9B79C`, clay `#D49A7A`, dusty blue `#9DB0C2`, ochre `#DDBB7B`, rose `#D8AFA6`. Darker text versions are in `studio/render_html.py`.

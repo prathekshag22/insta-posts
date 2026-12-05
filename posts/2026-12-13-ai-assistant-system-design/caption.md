@@ -1,5 +1,5 @@
 Status: DRAFT, awaiting approval. Proposed Sun 2026-12-13 10:00 IST (Metricool best hour for Sunday)
-Design: Figma file hBlcgMxp1cY3KyeEURLePP, frames p6_slide_1 and p6_slide_2 (minimal style)
+Design: Figma file hBlcgMxp1cY3KyeEURLePP, frames p6v2_slide_1 and p6v2_slide_2 (colourful architecture style)
 
 What actually happens after you hit send in an AI chat? 🧭
 
