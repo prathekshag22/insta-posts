@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Thu 2026-12-10 10:00 IST
+Status: SCHEDULED Thu 2026-12-10 10:00 IST (Metricool uuid -205596199671280383)
 Design: Canva DAHc2MW3QTo (https://canva.link/awrcb51k05droqs), exported then padded 3:4 -> 4:5
 
 Most AI chat apps fail in the interface, not the model. 💬

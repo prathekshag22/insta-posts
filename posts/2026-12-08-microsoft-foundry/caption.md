@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Tue 2026-12-08 10:00 IST
+Status: SCHEDULED Tue 2026-12-08 10:00 IST (Metricool uuid -7111287230282053713)
 
 Azure AI Foundry has a new name, and a lot more inside it. 🧭
 
