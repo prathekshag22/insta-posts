@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Sun 2026-12-06 18:00 IST (Metricool best-time score for Sunday 6 PM is the best evening slot).
+Status: SCHEDULED Sat 2026-12-05 18:00 IST (Metricool uuid -4609847402337646420, id 455218899). Approved by pratheksha ("the latest one is good to go for today"). Folder is dated 12-06 but it posts 12-05.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d1_s01..s08.
 
 Most AI assistants fail before the first line of code. They never decided what they were building.

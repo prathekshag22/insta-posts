@@ -4,16 +4,19 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 
 | Date | Day | Post | Status | Metricool uuid | Results (after 48h) |
 |---|---|---|---|---|---|
-| 2026-12-05 | Sat | Cloud AI assistant checklist (`posts/2026-12-05-cloud-ai-assistant`) | scheduled 18:00 | 4666007421749315800 | |
-| 2026-12-06 | Sun | Offline AI assistant checklist (`posts/2026-12-06-offline-ai-assistant`) | scheduled 10:00 | 7558778690041301345 | |
-| 2026-12-06 | Sun | Building OS Day 1: What are we building? (`posts/2026-12-06-ai-assistant-os-day1-scope`, 8 slides, Figma colourful checklist) | drafted, 18:00 proposed | | |
-| 2026-12-08 | Tue | Microsoft Foundry (formerly Azure AI Foundry) for developers & AI engineers (`posts/2026-12-08-microsoft-foundry`, riso theme) | scheduled 10:00 | -7111287230282053713 | |
-| 2026-12-10 | Thu | Chat assistant UI/UX checklist (`posts/2026-12-10-chat-assistant-ui-ux`, Canva) | scheduled 10:00 | -205596199671280383 | |
-| 2026-12-12 | Sat | Guardrails checklist for agentic AI assistants (`posts/2026-12-12-agentic-ai-guardrails`, minimal, Figma) | scheduled 10:00 | -6918291295617726657 | |
-| 2026-12-13 | Sun | AI assistant system design, diagram + steps (`posts/2026-12-13-ai-assistant-system-design`, 2 slides, Figma) | scheduled 10:00 | 5873557145466324494 | |
+| 2026-12-05 | Sat | Building OS Day 1: What are we building? (`posts/2026-12-06-ai-assistant-os-day1-scope`) | scheduled 18:00 | -4609847402337646420 | |
+| 2026-12-06 | Sun | Building OS Day 2: How will people use it? | to design | | |
+| 2026-12-07 | Mon | Building OS Day 3: What's the shape of the system? | to design | | |
+| 2026-12-08 | Tue | Building OS Day 4: How does the AI work? | to design | | |
+| 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? | to design | | |
+| 2026-12-10 | Thu | Building OS Day 6: Is it ready for real users? | to design | | |
+| 2026-12-11 | Fri | Building OS Day 7: How do we launch and keep it healthy? | to design | | |
+
+### Unscheduled 2026-12-05 (pratheksha: "whatever we created before, I don't want that posted")
+Moved to Metricool **drafts** (not deleted), same uuids: cloud AI assistant 4666007421749315800, offline assistant 7558778690041301345, Microsoft Foundry -7111287230282053713, chat UI/UX -205596199671280383, guardrails -6918291295617726657, system design 5873557145466324494. Post folders kept in `posts/`.
 
 ## Series: Cloud AI Assistant Building OS (week 1, from pratheksha 2026-12-05)
-Daily series, Sun 6 to Sat 12 Dec (cadence awaiting her pick). Plan: 7 posts in build order. Day 1 scope · Day 2 experience · Day 3 system shape · Day 4 AI engine · Day 5 knowledge + tools · Day 6 production-ready · Day 7 test, launch, improve. She asked for daily posting for this series, which overrides the Sat/Sun/Tue/Thu rule for it.
+Daily series at 18:00 IST, Sat 5 to Fri 11 Dec. Plan: 7 posts in build order. Day 1 scope · Day 2 experience · Day 3 system shape · Day 4 AI engine · Day 5 knowledge + tools · Day 6 production-ready · Day 7 test, launch, improve. She asked for daily posting for this series, which overrides the Sat/Sun/Tue/Thu rule for it.
 
 ## Backlog
 Add ideas here: topics pratheksha sends, questions from comments, and things that worked well before.

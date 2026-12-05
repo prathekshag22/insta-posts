@@ -10,7 +10,7 @@ Read this whole file before any posting work. Also read `docs/playbook.md` for h
 4. **Design in Figma (default since Dec 2026), keep it minimal.** pratheksha found the busier themes "too much design". Default look: plain warm off-white background, one muted accent, clean type, thin rules, lots of space (see the minimal style in `docs/playbook.md`). Build native 1080x1350 frames with the Figma connector (`use_figma`). Canva is the second choice (its pages come out 3:4 and its exports must be downloaded by hand). Use the in-repo `studio/` renderer only if both are unavailable, and tell pratheksha when that happens.
 5. **Must not look AI-generated.** No black-and-neon, glow gradients, glassmorphism, robot/brain stock imagery or emoji-heavy slides.
 6. **Host images in this repo** (public raw URLs). Never use third-party image hosts.
-7. **Post only on Saturday, Sunday, Tuesday and Thursday.** Pick the hour with Metricool `getBestTimeToPostByNetwork`. Text says "Up next", never "Tomorrow".
+7. **Post only on Saturday, Sunday, Tuesday and Thursday** (exception: a daily series she asks for, e.g. the Building OS week from 5 Dec 2026). Pick the hour with Metricool `getBestTimeToPostByNetwork`. Text says "Up next", never "Tomorrow".
 8. **Remind pratheksha** the day before a posting day if no approved post is queued. A scheduled task does this check.
 9. **Keep a local copy.** Everything Instagram-related (slides, captions, .md files) also goes to `C:\Users\prath\OneDrive\Desktop\Insta-post` on her PC.
 10. **Never schedule without her approval of that specific post** (slides + caption + time). Approval for one post doesn't cover the next.
