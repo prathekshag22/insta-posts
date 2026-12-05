@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting approval. Proposed Tue 2026-12-08 18:00 IST.
+Status: SCHEDULED Tue 2026-12-08 18:00 IST (Metricool uuid 1936743540482655191, id 455231573). Approved by pratheksha ("you can proceed with next step", 3:29 PM 12-05).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d4_s01..s08.
 
 Calling an LLM API takes a few lines of code. Making it feel reliable takes everything on these slides.
