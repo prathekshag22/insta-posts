@@ -11,7 +11,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? (`posts/2026-12-09-ai-assistant-os-day5-knowledge-tools`) | scheduled 18:00 | 1073915468028330049 | |
 | 2026-12-10 | Thu | Building OS Day 6: Is it ready for real users? (`posts/2026-12-10-ai-assistant-os-day6-production`) | scheduled Fri 12-11 18:00 (moved from Thu) | 7302857350215713357 | |
 | 2026-12-12 | Sat | Building OS Day 7: Test it like a user who wants it to fail (`posts/2026-12-12-ai-assistant-os-day7-launch`) | scheduled Sat 12-12 18:00 | -1434772507331245717 | |
-| 2026-12-13 | Sun | News hot take: An AI agent spent 2 weeks trying to hack Perplexity (SSRF, leaked keys in Git history, throwaway accounts) + 5 checks for your app | planned, needs approval | | |
+| 2026-12-13 | Sun | News hot take: An AI agent spent 2 weeks trying to hack Perplexity (`posts/2026-12-13-ai-agent-hacks-perplexity`) | awaiting approval (Sun 10:00) | | |
 | 2026-12-15 | Tue | Hype or Real? EP 02 (topic from that week's news; candidate: Apple's reported App Store for AI agents, a Bloomberg report, not confirmed) | planned, needs approval | | |
 | 2026-12-17 | Thu | Tutorial vs Production EP 02: RAG (tutorial = PDFs into a vector DB; production = permissions, freshness, citations, evals) | planned, needs approval | | |
 | 2026-12-19 | Sat | New series EP 01: winner of the Day 7 vote (A AI agents / B offline AI on your device) | planned, needs approval | | |
