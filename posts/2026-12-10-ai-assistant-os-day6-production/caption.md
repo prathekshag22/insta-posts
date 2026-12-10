@@ -1,16 +1,21 @@
-Status: DRAFT, awaiting approval. Proposed Thu 2026-12-10 18:00 IST.
-Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d6_s01..s09.
+Status: DRAFT. Proposed Fri 2026-12-11 18:00 IST.
+Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d6_s01..s09. Cover + last slide reworked 12-10 for engagement (slide_01b, slide_09b).
 
-It works on your laptop. Now it has to survive real users: deploys, traffic, attackers, privacy requests and a monthly bill.
+Your AI app works on your laptop. Here's what breaks when real users arrive 👇
 
-Day 6 of 7 of the Cloud AI Assistant Building OS: is it ready for real users?
+1. You test in production
+2. A bad deploy with no rollback
+3. Slow AI calls block the server
+4. Users can open other people's chats (the #1 API risk on the OWASP list)
+5. "Delete my data" has no button
+6. A retry loop burns your budget
 
-Today: three environments, a deploy pipeline with a real rollback, background workers for slow AI work, the authorization check APIs often miss, privacy controls, billing driven by webhooks, and usage limits that protect your budget.
+Swipe for the fix to each one: three environments, a pipeline you can roll back, background workers, per-object auth checks, privacy controls, billing through webhooks and spend alerts.
 
-Senior dev note: ready means you can deploy, roll back, see your costs and delete a user's data, all without panic.
+Day 6 of my Cloud AI Assistant Building OS series.
 
-🔖 Save this for your next build
-💬 Which of these do teams leave until after launch?
-➡️ Up next: Day 7, how do we launch and keep it healthy? (testing, monitoring, launch day)
+💬 Bad deploy or surprise bill: which hit you first? Answer A or B
+📩 Send this to a friend who's launching soon
+🔖 Save it for your own launch week
 
 #AIEngineering #CloudComputing #DevOps #CICD #AppSecurity #Privacy #SaaS #AIAssistant #SystemDesign #Scalability #BackendDevelopment #FullStackDeveloper #BuildInPublic #Developers
