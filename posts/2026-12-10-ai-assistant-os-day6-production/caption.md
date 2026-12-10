@@ -1,4 +1,4 @@
-Status: DRAFT. Proposed Fri 2026-12-11 18:00 IST.
+Status: SCHEDULED Fri 2026-12-11 18:00 IST (Metricool uuid 7302857350215713357, id 462641175). Approved by pratheksha ("yes", 9:31 PM 12-10, after asking for the hook rework).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames os_d6_s01..s09. Cover + last slide reworked 12-10 for engagement (slide_01b, slide_09b).
 
 Your AI app works on your laptop. Here's what breaks when real users arrive 👇
