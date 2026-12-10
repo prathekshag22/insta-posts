@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting pratheksha's approval. Proposed Sat 2026-12-12 18:00 IST.
+Status: SCHEDULED Sat 2026-12-12 18:00 IST (Metricool uuid -1434772507331245717, id 462650521). Approved by pratheksha ("ok done", 9:38 PM 12-10).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames 17:2..18:297 (y=18600).
 
 Your AI app passed the demo. Now test it like someone who wants it to fail 👇

@@ -10,7 +10,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-08 | Tue | Building OS Day 4: How does the AI work? (`posts/2026-12-08-ai-assistant-os-day4-ai-engine`) | scheduled 18:00 | 1936743540482655191 | |
 | 2026-12-09 | Wed | Building OS Day 5: How does it know things and do things? (`posts/2026-12-09-ai-assistant-os-day5-knowledge-tools`) | scheduled 18:00 | 1073915468028330049 | |
 | 2026-12-10 | Thu | Building OS Day 6: Is it ready for real users? (`posts/2026-12-10-ai-assistant-os-day6-production`) | scheduled Fri 12-11 18:00 (moved from Thu) | 7302857350215713357 | |
-| 2026-12-12 | Sat | Building OS Day 7: Test it like a user who wants it to fail (`posts/2026-12-12-ai-assistant-os-day7-launch`) | awaiting approval (Sat 18:00) | | |
+| 2026-12-12 | Sat | Building OS Day 7: Test it like a user who wants it to fail (`posts/2026-12-12-ai-assistant-os-day7-launch`) | scheduled Sat 12-12 18:00 | -1434772507331245717 | |
 
 ### Unscheduled 2026-12-05 (pratheksha: "whatever we created before, I don't want that posted")
 Moved to Metricool **drafts** (not deleted), same uuids: cloud AI assistant 4666007421749315800, offline assistant 7558778690041301345, Microsoft Foundry -7111287230282053713, chat UI/UX -205596199671280383, guardrails -6918291295617726657, system design 5873557145466324494. Post folders kept in `posts/`.
