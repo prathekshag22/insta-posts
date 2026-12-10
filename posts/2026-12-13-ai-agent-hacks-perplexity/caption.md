@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting pratheksha's approval. Proposed Sun 2026-12-13 10:00 IST (Metricool best time for Sunday).
+Status: SCHEDULED Sun 2026-12-13 10:00 IST (Metricool uuid 6341593014494315792, id 462708256). Approved by pratheksha ("ok", 10:15 PM 12-10).
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames px_s01..px_s08 (y=20200).
 
 An AI agent spent 2 weeks trying to hack Perplexity. It sent 48,000 requests in 13 minutes and got nothing 👇
