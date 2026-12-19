@@ -1,0 +1,9 @@
+# Offline AI · EP 01: Run an AI model on your laptop (green) - 8 slides
+01 COVER chip "NO INTERNET NEEDED". Hook: Run a ChatGPT-style AI on your own laptop. Rows: No cloud / runs on your machine · No API key / nothing to pay per request · No subscription / free to run locally. "Swipe for the 4-step setup."
+02 What's a local LLM? An AI model that runs on your own computer, not on a company's servers. Cloud AI: You → internet → their servers → answer. Local AI: You → your laptop → answer.
+03 Why run it locally? PRIVACY Your prompts stay on your device / COST No per-request API bills / OFFLINE Works once the model is downloaded / CONTROL Pick, swap and test any open model. Trade-off: your laptop does the work, so speed depends on its RAM and GPU.
+04 The 3 tools. Ollama (TERMINAL) Run models with one command, plus a local API / LM Studio (APP) Download and chat with models in a desktop app / Hugging Face (LIBRARY) Browse open models and read their model cards. Note: Ollama + LM Studio both have free local use.
+05 Set it up in 4 steps. 1 Install Ollama (ollama.com/download) / 2 Open your terminal / 3 Run the command (first run downloads the model, about 2 GB) / 4 Ask it anything, type /bye to exit. Code block: $ ollama run llama3.2
+06 Which model should you run? Llama 3.2 (Meta) 3B · 2.0 GB / Phi-4-mini (Microsoft) 3.8B · 2.5 GB / Qwen 3.5 (Qwen) 4B · 3.3 GB+ / Gemma 4 (Google DeepMind) e2b · 4.6 GB+. Rule: 8 GB RAM → start small. 16 GB+ is the comfortable spot.
+07 The best part: turn off the Wi-Fi. It still answers. Works offline: chatting, local API, your files in LM Studio. Needs internet: downloading models, app updates, Ollama ":cloud" models. Your laptop. Your model. Your control.
+08 Have you run an AI model locally? A) Yes, already do B) Not yet, saving this. Save for your first setup / Comment LOCAL AI for the full tutorial / Up next: turn your laptop into a personal AI assistant.
