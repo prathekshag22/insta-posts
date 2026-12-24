@@ -5,3 +5,8 @@
 - MadRobot, 13 Dec 2026: page counts 145 / 82 / 21; no peer review yet: https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/
 - October withdrawal of 3 papers a day after release over a sign error: https://cryptobriefing.com/openai-withdraws-ai-generated-math-papers/ (also aiweekly.co, neoteo.com)
 - Background (well established): Riemann 1859; Clay Millennium Prize $1M; Mochizuki's 2012 abc proof claim still disputed; Schanuel's conjecture from the 1960s; ERH for Dedekind zeta functions includes the classic Riemann hypothesis as the case of the rationals.
+
+## Recheck 24 Dec 2026
+- No errors, withdrawals or peer review reported for the 12 Dec manuscripts as of 24 Dec (searched; vibemathlab status page, 15 Dec: https://www.vibemathlab.com/news/openai-transcendence-abc-riemann-schanuel-manuscripts-2026-12).
+- Schanuel Lean checks (MIT verification page, reported 17 Dec): nine challenges passed the build, axiom, kernel, lean4lean and comparator checks; one leanchecker --fresh whole-closure replay ran out of memory after ~24.5 h, "Not a verdict": https://www.vlsi.kr/en/openai-schanuel-conjecture-proof-claim-lean-verification-en/
+- Changes: cover pill "THIS WEEK'S CLAIM" -> "THE BIG CLAIM · 12 DEC" (slide_01b); slide 4 Schanuel row updated (slide_04b). Verdict unchanged.

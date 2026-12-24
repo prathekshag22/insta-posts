@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting pratheksha's approval. Proposed Tue 2026-12-15 10:00 IST (Metricool best Tuesday hour).
+Status: DRAFT, approved by pratheksha via card ("Both this weekend", 24 Dec). Schedule Sat 2026-12-26 10:00 IST.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames hr2_s01..hr2_s08 (y=21800).
 
 OpenAI says its AI proved the Riemann hypothesis. Hype or real? 👇
