@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting pratheksha's approval. Proposed Tue 2026-12-29 10:00 IST (Metricool best Tuesday hour).
+Status: SCHEDULED Tue 2026-12-29 10:00 IST (approved 12-24), Metricool uuid 7448625749700071104.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames oa2_s01..oa2_s08 (y=25000). Slides 3-8 were revised 12-24 after the Figma MCP call limit was hit, re-rendered in the same style with HTML (/tmp render, Instrument Sans/JetBrains Mono/Caveat). The PNGs here are the source of truth; Figma frames 3, 5, 7 are out of date. 8 slides.
 
 Your laptop can be a personal AI assistant, not just a chatbot. 🧠
