@@ -12,7 +12,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-10 | Thu | Building OS Day 6: Is it ready for real users? (`posts/2026-12-10-ai-assistant-os-day6-production`) | scheduled Fri 12-11 18:00 (moved from Thu) | 7302857350215713357 | |
 | 2026-12-12 | Sat | Building OS Day 7: Test it like a user who wants it to fail (`posts/2026-12-12-ai-assistant-os-day7-launch`) | scheduled Sat 12-12 18:00 | -1434772507331245717 | |
 | 2026-12-13 | Sun | News hot take: An AI agent spent 2 weeks trying to hack Perplexity (`posts/2026-12-13-ai-agent-hacks-perplexity`) | scheduled Sun 12-13 10:00 | 6341593014494315792 | |
-| 2026-12-15 | Tue | Hype or Real? EP 02: OpenAI's AI math proofs (`posts/2026-12-15-hype-or-real-ep02-ai-math-proofs`) | moved to Sat 12-26 10:00 (approved 12-24) | | |
+| 2026-12-15 | Tue | Hype or Real? EP 02: OpenAI's AI math proofs (`posts/2026-12-15-hype-or-real-ep02-ai-math-proofs`) | scheduled Sat 12-26 10:00 | 5739815748496870254 | |
 | 2026-12-17 | Thu | Tutorial vs Production EP 02: RAG (tutorial = PDFs into a vector DB; production = permissions, freshness, citations, evals) | planned, needs approval | | |
 | 2026-12-27 | Sun | Offline AI EP 01: Run a ChatGPT-style AI on your own laptop (`posts/2026-12-19-offline-ai-ep01-local-llms`) | scheduled Sun 12-27 10:00 (moved from Sat 12-19) | -8571105891073898760 | |
 

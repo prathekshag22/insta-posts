@@ -1,4 +1,4 @@
-Status: DRAFT, approved by pratheksha via card ("Both this weekend", 24 Dec). Schedule Sat 2026-12-26 10:00 IST.
+Status: SCHEDULED Sat 2026-12-26 10:00 IST (Metricool uuid 5739815748496870254, id 484134085). Approved by pratheksha via card "Both this weekend" (24 Dec) after a fact recheck; slides 01b/04b updated.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames hr2_s01..hr2_s08 (y=21800).
 
 OpenAI says its AI proved the Riemann hypothesis. Hype or real? 👇
