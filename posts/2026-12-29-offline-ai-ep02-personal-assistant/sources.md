@@ -6,3 +6,4 @@
 - Ollama FAQ: "We don't see your prompts or data when you run locally"; binds to 127.0.0.1:11434 by default (OLLAMA_HOST to change): https://docs.ollama.com/faq
 - Open WebUI quick start: `python -m pip install open-webui`, `open-webui serve`, http://localhost:8080, Python 3.11/3.12, chat with documents / knowledge base, OFFLINE_MODE: https://docs.openwebui.com/getting-started/quick-start/
 - Llama 3.2 on Ollama (base model from EP 01): https://ollama.com/library/llama3.2
+- Ollama Python library, pip install ollama, chat(): https://github.com/ollama/ollama-python
