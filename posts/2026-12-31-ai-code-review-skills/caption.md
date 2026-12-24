@@ -1,4 +1,4 @@
-Status: DRAFTED 2026-12-24, awaiting pratheksha's approval. Proposed: Thu 2026-12-31 10:00 IST.
+Status: SCHEDULED Thu 2026-12-31 10:00 IST (approved 12-24), Metricool uuid 5649169693096823019.
 Design: Figma MCP call limit was still hit, so rendered from HTML in the same colourful-cards style (/mnt/project-files/carousels/ai-code-review-skills/render). 8 slides. Standalone topic, not part of Offline AI.
 
 AI writes your code. Who reviews it? 👀
