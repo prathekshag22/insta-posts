@@ -1,4 +1,4 @@
-Status: DRAFT, awaiting pratheksha's approval. Proposed Sat 2026-12-19 18:00 IST (Metricool best remaining Saturday hour), fallback Sun 2026-12-20 10:00 IST.
+Status: SCHEDULED Sun 2026-12-27 10:00 IST (approved 12-24), Metricool uuid -8571105891073898760.
 Design: Figma hBlcgMxp1cY3KyeEURLePP, frames oa1_s01..oa1_s08 (y=23400). 8 slides.
 
 What if your AI kept working with the Wi-Fi off? 💻

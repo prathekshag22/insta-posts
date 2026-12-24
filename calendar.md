@@ -14,7 +14,7 @@ Posting days: **Sat, Sun, Tue, Thu** (IST). Status: idea → drafted → approve
 | 2026-12-13 | Sun | News hot take: An AI agent spent 2 weeks trying to hack Perplexity (`posts/2026-12-13-ai-agent-hacks-perplexity`) | scheduled Sun 12-13 10:00 | 6341593014494315792 | |
 | 2026-12-15 | Tue | Hype or Real? EP 02: OpenAI's AI math proofs (`posts/2026-12-15-hype-or-real-ep02-ai-math-proofs`) | awaiting approval (Tue 10:00) | | |
 | 2026-12-17 | Thu | Tutorial vs Production EP 02: RAG (tutorial = PDFs into a vector DB; production = permissions, freshness, citations, evals) | planned, needs approval | | |
-| 2026-12-19 | Sat | Offline AI EP 01: Run a ChatGPT-style AI on your own laptop (`posts/2026-12-19-offline-ai-ep01-local-llms`) | drafted, awaiting approval (Sat 18:00 or Sun 10:00) | | |
+| 2026-12-27 | Sun | Offline AI EP 01: Run a ChatGPT-style AI on your own laptop (`posts/2026-12-19-offline-ai-ep01-local-llms`) | scheduled Sun 12-27 10:00 (moved from Sat 12-19) | -8571105891073898760 | |
 
 ### Unscheduled 2026-12-05 (pratheksha: "whatever we created before, I don't want that posted")
 Moved to Metricool **drafts** (not deleted), same uuids: cloud AI assistant 4666007421749315800, offline assistant 7558778690041301345, Microsoft Foundry -7111287230282053713, chat UI/UX -205596199671280383, guardrails -6918291295617726657, system design 5873557145466324494. Post folders kept in `posts/`.
